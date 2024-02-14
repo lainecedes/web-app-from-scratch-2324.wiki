@@ -30,11 +30,7 @@ For the first version of loading my data, I used a JSON format directly in my cl
 ![jsonuserselect](https://github.com/lainecedes/web-app-from-scratch-2324/assets/65594330/5b5474d7-bdf4-438c-b35a-1cdfdf5f8ba8)
 
 ![jsonhtml](https://github.com/lainecedes/web-app-from-scratch-2324/assets/65594330/0091e6b4-80f0-43ef-b360-d98079fdae85)
-***
 
-
-### From Static to Dynamic
-While working on my app, I found out that the API I wanted to use is external and required a private key, so that meant I had to convert my static web app to a dynamic Node.js web server.
 
 
 
