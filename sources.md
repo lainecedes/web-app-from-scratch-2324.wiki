@@ -1,6 +1,7 @@
 # Sources
 - [Stardew Dressup](https://lybell-art.github.io/stardew-dressup/)
 - [Mario Kart Pixel Icon](https://www.steamgriddb.com/icon/298)
+- [Tom Nook Icon](https://nl.pinterest.com/pin/304485624813422750/)
 - [Animal Crossing New Horizons -  NookPhone Icons](https://imgur.com/t/animalcrossingnewhorizons/jeZHQZL)
 - [Stardew Valley Day background](https://stardewvalleywiki.com/mediawiki/extensions/StardewValley/images/stardewbackground.png)
 - [ChatGPT 3.5 - OpenAI Prompts](https://chat.openai.com/)
