@@ -1,5 +1,5 @@
 
-# API
+# Loading personal data and the Nookipedia API
 
 ## JSON data in client-side Javascript
 While making my JSON format, I didn't really get the memo on how I should write it, so I started with making a format directly into my client side script alongside my static files. There I stored the data in a profiles variable and loaded this data along with assigning the correct properties in my HTML dynamically using a innerHTML tag.
