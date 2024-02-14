@@ -7,7 +7,7 @@ The steps and the process of building my web app is to be found here:
 * [Loading personal data and the Nookipedia API](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/api)
 * [Using the dialog tag for accesibility](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/accessibility)
 * [Results and reflection](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/reflection)
-* [Planning](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/planning)
+* [Changelog and planning](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/changelog)
 
 
 # Meta
