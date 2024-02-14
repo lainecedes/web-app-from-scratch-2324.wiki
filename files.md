@@ -18,3 +18,6 @@ Then I started with my CSS styling. I made some custom properties since i'm reus
 
 ![gridexample2](https://github.com/lainecedes/web-app-from-scratch-2324/assets/65594330/be338627-ccf8-4fb4-90c9-626647e48f8a)
 
+I wanted to go for a pixel themed look, so I played with the box shadows to create this effect.
+
+![carbon(1)](https://github.com/lainecedes/web-app-from-scratch-2324/assets/65594330/6e7fd2ef-715c-44ec-8850-004116040662)
