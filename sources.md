@@ -1,1 +1,12 @@
 # Sources
+- [Stardew Dressup](https://lybell-art.github.io/stardew-dressup/)
+- [Mario Kart Pixel Icon](https://www.steamgriddb.com/icon/298)
+- [Animal Crossing New Horizons -  NookPhone Icons](https://imgur.com/t/animalcrossingnewhorizons/jeZHQZL)
+- Stardew Valley backgrounds - Day - reddit
+- [ChatGPT 3.5 - OpenAI Prompts](https://chat.openai.com/)
+  - what is an authorization header in api context?
+  - can you render JSON without a templating view?
+  - why am I not able to use fetch in server side?
+- [Stardew Valley Wiki - Coop Chicken file](https://stardewvalleywiki.com/Stardew_Valley_Wiki)
+- [How To Deploy Your Node.JS Backend Project to Vercel: A Step by Step Guide](https://masteringbackend.com/posts/how-to-deploy-your-node-js-backend-project-to-vercel-a-step-by-step-guide)
+- [Nookipedia API Documentation](https://api.nookipedia.com/)
