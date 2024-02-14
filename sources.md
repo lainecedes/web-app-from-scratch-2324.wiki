@@ -2,7 +2,7 @@
 - [Stardew Dressup](https://lybell-art.github.io/stardew-dressup/)
 - [Mario Kart Pixel Icon](https://www.steamgriddb.com/icon/298)
 - [Animal Crossing New Horizons -  NookPhone Icons](https://imgur.com/t/animalcrossingnewhorizons/jeZHQZL)
-- Stardew Valley backgrounds - Day - reddit
+- [Stardew Valley Day background](https://stardewvalleywiki.com/mediawiki/extensions/StardewValley/images/stardewbackground.png)
 - [ChatGPT 3.5 - OpenAI Prompts](https://chat.openai.com/)
   - what is an authorization header in api context?
   - can you render JSON without a templating view?
@@ -11,7 +11,7 @@
 - [How To Deploy Your Node.JS Backend Project to Vercel: A Step by Step Guide](https://masteringbackend.com/posts/how-to-deploy-your-node-js-backend-project-to-vercel-a-step-by-step-guide)
 - [Nookipedia API Documentation](https://api.nookipedia.com/)
 - [CSS Pixel Art with box-shadow](https://medium.com/@gokhanozturk/css-pixel-art-with-box-shadow-e16fdabaf5fe)
-- [Using the Node.js Runtime with Serverless Functions](https://vercel.com/docs/functions/runtimes/node-js)https://vercel.com/docs/functions/runtimes/node-js
+- [Using the Node.js Runtime with Serverless Functions](https://vercel.com/docs/functions/runtimes/node-js)
 - [Using Express.js with Vercel](https://vercel.com/guides/using-express-with-vercel)
 - [EJS -- Embedded JavaScript templates](https://ejs.co/)
 - [Server or Client API calls? Fetch API in Node](https://forum.freecodecamp.org/t/server-or-client-api-calls-fetch-api-in-node/351853)
