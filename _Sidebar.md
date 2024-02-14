@@ -5,7 +5,7 @@ The steps and the process of building my web app is to be found here:
 * [🧖🏿‍♀️ - The static files](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/Files)
 * [💁🏾‍♀️ - Working with Node.js and Express](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/node%E2%80%90express)
 * [📊 - Loading personal data and the Nookipedia API](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/api)
-* [📊 - Using the dialog tag for accesibility]()
+* [📊 - Using the dialog tag for accesibility](https://github.com/lainecedes/web-app-from-scratch-2324/wiki/accessibility)
 * [💁🏾‍♀️ - Results and reflection]()
 
 # Meta
