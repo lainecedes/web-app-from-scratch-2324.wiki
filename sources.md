@@ -10,3 +10,12 @@
 - [Stardew Valley Wiki - Coop Chicken file](https://stardewvalleywiki.com/Stardew_Valley_Wiki)
 - [How To Deploy Your Node.JS Backend Project to Vercel: A Step by Step Guide](https://masteringbackend.com/posts/how-to-deploy-your-node-js-backend-project-to-vercel-a-step-by-step-guide)
 - [Nookipedia API Documentation](https://api.nookipedia.com/)
+- [CSS Pixel Art with box-shadow](https://medium.com/@gokhanozturk/css-pixel-art-with-box-shadow-e16fdabaf5fe)
+- [Using the Node.js Runtime with Serverless Functions](https://vercel.com/docs/functions/runtimes/node-js)https://vercel.com/docs/functions/runtimes/node-js
+- [Using Express.js with Vercel](https://vercel.com/guides/using-express-with-vercel)
+- [EJS -- Embedded JavaScript templates](https://ejs.co/)
+- [Server or Client API calls? Fetch API in Node](https://forum.freecodecamp.org/t/server-or-client-api-calls-fetch-api-in-node/351853)
+- Adobe Illustrator
+- Stardew Valley Sprites
+- [NookPhone made by IdreedInc - Used cellular icons sources for making my own NookPhone](https://github.com/IdreesInc/NookPhone)
+
